@@ -28,7 +28,7 @@
 - [x] Untrack `node_modules` and `dist` (G1)
 - [x] Store the password as a salted hash using Web Crypto (G2): PBKDF2-SHA-256, 150k iterations, plain-text values migrated on load
 - [ ] Minimal permissions: drop the content script or narrow its match patterns (G3)
-- [ ] Use a single version number; the build script copies it into the manifest (G4)
+- [x] Use a single version number; the build script copies it into the manifest (G4): `package.json` is the source, a Vite plugin (`scripts/manifest-version.js`) writes it into `dist/manifest.json`
 - [ ] Add ESLint and Vitest; unit tests for the blocking-rule generation logic (G5)
 
 ### Sprint 2 — Store release (1 week)

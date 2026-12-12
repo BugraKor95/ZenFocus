@@ -9,6 +9,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Plan: `docs/RO
 - First unit tests (`npm test`, 4 tests); `package.json` version aligned with the manifest (1.1.0).
 
 ### Changed
+- `package.json` is now the single source of the version: the build copies it into `dist/manifest.json` (`scripts/manifest-version.js`, rejects versions Chrome would refuse). Release by bumping `package.json` only; `public/manifest.json` keeps a placeholder. Tests 4 → 8; lockfile version fixed (1.0.0 → 1.1.0). (`gece/2026-12-12-tek-surum`)
 - `node_modules` and `dist` removed from version control (PR #1).
 
 ### Added
